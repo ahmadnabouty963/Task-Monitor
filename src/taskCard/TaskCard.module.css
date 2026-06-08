@@ -1,0 +1,78 @@
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.title {
+  margin-top: 0;
+  color: #333;
+}
+
+.info p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.statusBadge,
+.priorityBadge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.statusOffen {
+  background-color: #f0f0f0;
+  color: #666;
+}
+
+.statusProgress {
+  background-color: #ffe0b2;
+  color: #e65100;
+}
+
+.statusDone {
+  background-color: #c8e6c9;
+  color: #2e7d32;
+}
+
+.priorityHigh {
+  background-color: #ffcdd2;
+  color: #c62828;
+}
+
+.priorityNormal {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.toggleBtn {
+  margin-top: 12px;
+  padding: 6px 12px;
+  border: 1px solid #1976d2;
+  border-radius: 4px;
+  background-color: transparent;
+  color: #1976d2;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.toggleBtn:hover {
+  background-color: #1976d2;
+  color: #ffffff;
+}
